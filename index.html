@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тихий угол — кофейня</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Тихий угол<span>.</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Меню</button>
+      <nav id="navigation" aria-label="Главная навигация">
+        <a href="#home">Главная</a>
+        <a href="#menu">Меню</a>
+        <a href="#about">О нас</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero container" id="home">
+      <div>
+        <p class="eyebrow">МАЛЕНЬКАЯ ГОРОДСКАЯ КОФЕЙНЯ</p>
+        <h1>Время для чашки кофе.</h1>
+        <p>Уютное место для неспешных утр, встреч с друзьями и маленьких перерывов.</p>
+        <a href="#menu" class="button">Посмотреть меню</a>
+      </div>
+      <div class="coffee-art" aria-hidden="true">
+        <svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="182" cy="210" rx="115" ry="25" fill="#b9c4ae"/>
+          <path d="M245 119h27c32 0 32 51-4 51h-29" fill="none" stroke="#f8f2e7" stroke-width="15"/>
+          <path d="M99 117h145v52c0 25-26 42-72 42s-73-17-73-42z" fill="#f8f2e7"/>
+          <ellipse cx="171.5" cy="117" rx="72.5" ry="20" fill="#ded0bd"/>
+          <ellipse cx="171.5" cy="117" rx="64" ry="15" fill="#a77b60"/>
+          <path d="M171 126c-8-7-27-13-15-16 7-2 12 1 15 4 3-3 8-6 15-4 12 3-7 9-15 16z" fill="#f8e6cb"/>
+          <g stroke="#fff8ed" stroke-width="4" stroke-linecap="round" fill="none"><path d="M149 88c-17-19 15-25 0-43"/><path d="M174 81c-17-19 15-25 0-43"/><path d="M199 88c-17-19 15-25 0-43"/></g>
+        </svg>
+      </div>
+    </section>
+    <section id="menu" class="section container">
+      <h2>Наше меню</h2>
+      <p class="muted">Любимые напитки и что-нибудь вкусное к ним.</p>
+      <div class="filters" aria-label="Категории меню">
+        <button class="filter active" data-filter="all" aria-pressed="true">Всё</button>
+        <button class="filter" data-filter="coffee" aria-pressed="false">Кофе</button>
+        <button class="filter" data-filter="dessert" aria-pressed="false">Десерты</button>
+      </div>
+      <div class="cards">
+        <article class="card" data-category="coffee"><h3>Капучино</h3><p>Эспрессо с воздушной молочной пенкой.</p><span>190 ₽</span></article>
+        <article class="card" data-category="coffee"><h3>Латте</h3><p>Мягкий молочный кофе.</p><span>220 ₽</span></article>
+        <article class="card" data-category="coffee"><h3>Флэт уайт</h3><p>Двойной эспрессо и молоко.</p><span>240 ₽</span></article>
+        <article class="card" data-category="dessert"><h3>Круассан</h3><p>Хрустящая выпечка с маслом.</p><span>160 ₽</span></article>
+        <article class="card" data-category="dessert"><h3>Чизкейк</h3><p>Нежный сливочный десерт.</p><span>260 ₽</span></article>
+        <article class="card" data-category="dessert"><h3>Брауни</h3><p>Шоколадный пирог с мягкой серединой.</p><span>210 ₽</span></article>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="container section">
+        <h2>О нас</h2>
+        <p>Мы хотели создать место, где можно выдохнуть и забыть о городской суете. Готовим кофе с заботой, любим простые десерты и тёплые разговоры.</p>
+        <p><strong>Режим работы:</strong> ежедневно с 9:00 до 21:00.</p>
+      </div>
+    </section>
+    <section class="section container" id="faq">
+      <h2>Частые вопросы</h2>
+      <details><summary>Можно взять кофе с собой?</summary><p>Конечно! Любой напиток можно заказать с собой.</p></details>
+      <details><summary>Есть ли растительное молоко?</summary><p>Да, у нас есть овсяное и миндальное молоко.</p></details>
+      <details><summary>Можно ли прийти с ноутбуком?</summary><p>Да, в кофейне есть Wi-Fi и розетки.</p></details>
+    </section>
+  </main>
+  <footer><div class="container">© 2026 Тихий угол · Учебный проект</div></footer>
+</body>
+</html>
